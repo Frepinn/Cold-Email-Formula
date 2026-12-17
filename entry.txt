@@ -1,0 +1,8 @@
+COLD EMAIL ANY PRODUCT (fill [] only; 1 claim, 1 CTA, no fake Re:/FW:, no invented proof)
+SUBJECTS pick 1: "[FirstName], idea for [Company]" / "[Pain] at [Company]?" / "2-min look: [Result] without [Cost]" / "[Trigger] -> [Outcome]"
+OPENER: "Hi [FirstName] — saw [trigger: launch/hiring/post + date]; most [role]s say [pain] costs [time/money] weekly."
+BODY: "We help [similar teams] get [measurable result] by [mechanism, 6 words], without [usual objection]. Proof: [real customer+metric+timeframe; none? offer pilot, never invent]."
+CTA: "Worth 15 min Tue/Wed? Reply 'send' for a 3-bullet plan for [Company] first — no deck, no pitch unless it helps."
+SIGN: "[Name], [Title], [Company] | [address/proof] | Not relevant? Reply 'no', I won't follow up."
+FOLLOW-UP day 3: "Floating this up, [FirstName]: close the loop, or send the 3 bullets? Either answer helps."
+RULES: personalize line 1 or don't send; body <90 words; 1 link max; verify role/company; mobile-preview test; stop on no/bounce.
